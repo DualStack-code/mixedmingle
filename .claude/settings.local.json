@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(firebase --version)",
+      "Bash(find:*)",
+      "Bash(flutter pub:*)",
+      "Bash(dart pub global activate:*)",
+      "Bash(flutterfire:*)",
+      "Bash(dart pub global run flutterfire_cli:flutterfire:*)",
+      "Bash(timeout 60 dart pub global run flutterfire_cli:flutterfire configure:*)",
+      "Bash(flutter run:*)",
+      "Bash(flutter:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(gh repo view:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
